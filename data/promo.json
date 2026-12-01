@@ -1,8 +1,8 @@
 {
  "month": "2026년 12월",
- "updated": "2026.11.04 판매조건 기준",
+ "updated": "2026.12.01 판매조건 기준",
  "status": "live",
- "headline": "12월 판매조건입니다(11월 조건 동일 유지). 연식(27년식·26년식)별 기본 할인과 벤츠파이낸셜(MBF) 이용 조건을 확인하세요.",
+ "headline": "12월 판매조건입니다. 연식(27년식·26년식)별 기본 할인과 벤츠파이낸셜(MBF) 이용 조건을 확인하세요.",
  "notes": [
   "할인 금액은 개소세 인하 전 차량가 × 기본할인율로 계산한 금액입니다.",
   "예상 차량가는 차량가(개소세 적용가)에서 할인 금액을 뺀 참고 금액이며, 등록비·옵션·보험료는 포함되지 않습니다.",
@@ -14,6 +14,30 @@
    "cls": "Compact",
    "label": "컴팩트",
    "rows": [
+    {
+     "model": "CLA 220",
+     "before": 59900000,
+     "after": 59900000,
+     "rate": null,
+     "total": null,
+     "mbf": "6.6%",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "CLA 220 AMG Line",
+     "before": 62900000,
+     "after": 62900000,
+     "rate": null,
+     "total": null,
+     "mbf": "6.6%",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
     {
      "model": "GLA 250 4MATIC AMG Line (H247)",
      "before": 70800000,
@@ -61,24 +85,24 @@
      "model": "E 300 4MATIC EXCLUSIVE",
      "before": 94800000,
      "after": 94800000,
-     "rate": 8,
-     "total": 7584000,
-     "mbf": "6.6%",
+     "rate": 10,
+     "total": 9480000,
+     "mbf": "4.7%",
      "lease": "4%",
      "cq": "",
-     "remark": "MBF 기본할인 12%",
+     "remark": "MBF 기본할인 14%",
      "edition": false
     },
     {
      "model": "E 300 4MATIC AMG Line",
      "before": 100100000,
      "after": 100100000,
-     "rate": 8,
-     "total": 8008000,
-     "mbf": "6.6%",
+     "rate": 10,
+     "total": 10010000,
+     "mbf": "4.7%",
      "lease": "4%",
      "cq": "",
-     "remark": "MBF 기본할인 12%",
+     "remark": "MBF 기본할인 14%",
      "edition": false
     },
     {
@@ -110,66 +134,138 @@
   {
    "year": "27년식",
    "cls": "SUV",
-   "label": "GLC·G-Class",
+   "label": "SUV·G-Class",
    "rows": [
     {
      "model": "GLC 300",
-     "before": 80000000,
-     "after": 80000000,
-     "rate": 7,
-     "total": 5600000,
+     "before": 77000000,
+     "after": 77000000,
+     "rate": 11,
+     "total": 8470000,
      "mbf": "6.6%",
      "lease": "1%",
      "cq": "1%",
-     "remark": "MBF 기본할인 8%",
+     "remark": "MBF 기본할인 12%",
      "edition": false
     },
     {
      "model": "GLC 300 4MATIC AVANTGARDE",
      "before": 82500000,
      "after": 82500000,
-     "rate": 7,
-     "total": 5775000,
+     "rate": 11,
+     "total": 9075000,
      "mbf": "6.6%",
      "lease": "1%",
      "cq": "1%",
-     "remark": "MBF 기본할인 8%",
+     "remark": "MBF 기본할인 12%",
      "edition": false
     },
     {
      "model": "GLC 300 4MATIC Coupé AVANTGARDE",
      "before": 86600000,
      "after": 86600000,
-     "rate": 7,
-     "total": 6062000,
+     "rate": 11,
+     "total": 9526000,
      "mbf": "6.6%",
      "lease": "1%",
      "cq": "1%",
-     "remark": "MBF 기본할인 8%",
+     "remark": "MBF 기본할인 12% · 쿠페 MBF 무이자 가능",
      "edition": false
     },
     {
      "model": "GLC 300 AMG Line",
      "before": 95500000,
      "after": 95500000,
-     "rate": 7,
-     "total": 6685000,
+     "rate": 11,
+     "total": 10505000,
      "mbf": "6.6%",
      "lease": "1%",
      "cq": "1%",
-     "remark": "MBF 기본할인 8%",
+     "remark": "MBF 기본할인 12%",
      "edition": false
     },
     {
      "model": "GLC 300 Coupé AMG Line",
      "before": 96900000,
      "after": 96900000,
-     "rate": 7,
-     "total": 6783000,
+     "rate": 11,
+     "total": 10659000,
      "mbf": "6.6%",
      "lease": "1%",
      "cq": "1%",
-     "remark": "MBF 기본할인 8%",
+     "remark": "MBF 기본할인 12% · 쿠페 MBF 무이자 가능",
+     "edition": false
+    },
+    {
+     "model": "GLE 450 AMG Line",
+     "before": 136700000,
+     "after": 136700000,
+     "rate": 5,
+     "total": 6835000,
+     "mbf": "",
+     "lease": "",
+     "cq": "1%",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "GLE 450 Coupé AMG Line",
+     "before": 140800000,
+     "after": 140800000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "1%",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "GLS 450",
+     "before": 155100000,
+     "after": 155100000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "GLS 450 AMG Line",
+     "before": 161200000,
+     "after": 161200000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "GLS 450 4MATIC 6-seater",
+     "before": 152000000,
+     "after": 152000000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "GLS 450 4MATIC AMG Line 6-seater",
+     "before": 158100000,
+     "after": 158100000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
      "edition": false
     },
     {
@@ -180,7 +276,19 @@
      "total": null,
      "mbf": "",
      "lease": "",
-     "cq": "1%",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "G 450 d MANUFAKTUR",
+     "before": 228200000,
+     "after": 228200000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
      "remark": "",
      "edition": false
     },
@@ -192,7 +300,19 @@
      "total": null,
      "mbf": "3.3%",
      "lease": "",
-     "cq": "1%",
+     "cq": "",
+     "remark": "MBF 무이자 가능",
+     "edition": false
+    },
+    {
+     "model": "AMG G 63 MANUFAKTUR",
+     "before": 301000000,
+     "after": 301000000,
+     "rate": null,
+     "total": null,
+     "mbf": "3.3%",
+     "lease": "",
+     "cq": "",
      "remark": "MBF 무이자 가능",
      "edition": false
     }
@@ -326,8 +446,8 @@
      "total": 0,
      "mbf": "6.6%",
      "lease": "",
-     "cq": "EW",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "cq": "2%",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용 / 타 브랜드 보유 시 연장보증(EW)",
      "edition": false
     },
     {
@@ -338,8 +458,8 @@
      "total": 0,
      "mbf": "6.6%",
      "lease": "",
-     "cq": "EW",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "cq": "2%",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용 / 타 브랜드 보유 시 연장보증(EW)",
      "edition": false
     },
     {
@@ -350,8 +470,8 @@
      "total": 0,
      "mbf": "6.6%",
      "lease": "",
-     "cq": "EW",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "cq": "2%",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용 / 타 브랜드 보유 시 연장보증(EW)",
      "edition": false
     },
     {
@@ -362,8 +482,8 @@
      "total": 0,
      "mbf": "6.6%",
      "lease": "",
-     "cq": "EW",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "cq": "2%",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용 / 타 브랜드 보유 시 연장보증(EW)",
      "edition": false
     },
     {
@@ -374,8 +494,8 @@
      "total": 0,
      "mbf": "6.6%",
      "lease": "",
-     "cq": "EW",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "cq": "2%",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용 / 타 브랜드 보유 시 연장보증(EW)",
      "edition": false
     },
     {
@@ -386,8 +506,8 @@
      "total": 0,
      "mbf": "6.6%",
      "lease": "",
-     "cq": "EW",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "cq": "2%",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용 / 타 브랜드 보유 시 연장보증(EW)",
      "edition": false
     },
     {
@@ -399,7 +519,7 @@
      "mbf": "6.6%",
      "lease": "",
      "cq": "",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
@@ -411,7 +531,7 @@
      "mbf": "6.6%",
      "lease": "",
      "cq": "",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
@@ -423,7 +543,153 @@
      "mbf": "6.6%",
      "lease": "",
      "cq": "",
-     "remark": "사전계약 고객·기존 S-Class 보유 시: 현금·타사 금융 MBK WP 1년 / MBF 이용 MBK WP 2년",
+     "remark": "기존 S-Class 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
+     "edition": false
+    }
+   ]
+  },
+  {
+   "year": "27년식",
+   "cls": "BEV",
+   "label": "전기차",
+   "rows": [
+    {
+     "model": "G 580 with EQ Technology",
+     "before": 219000000,
+     "after": 219000000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "MBK WP 2년",
+     "edition": false
+    },
+    {
+     "model": "G 580 with EQ Technology MANUFAKTUR",
+     "before": 238500000,
+     "after": 238500000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "MBK WP 2년",
+     "edition": false
+    },
+    {
+     "model": "CLA 200 electric Advanced",
+     "before": 55800000,
+     "after": 55800000,
+     "rate": null,
+     "total": 1000000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "100만원 할인",
+     "edition": false
+    },
+    {
+     "model": "CLA 200 electric AMG Line",
+     "before": 58900000,
+     "after": 58900000,
+     "rate": null,
+     "total": 1000000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "100만원 할인",
+     "edition": false
+    },
+    {
+     "model": "CLA 200 electric Essential",
+     "before": 52900000,
+     "after": 52900000,
+     "rate": null,
+     "total": 1000000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "100만원 할인",
+     "edition": false
+    },
+    {
+     "model": "CLA 250+ electric AMG Line",
+     "before": 67700000,
+     "after": 67700000,
+     "rate": null,
+     "total": 1000000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "100만원 할인",
+     "edition": false
+    },
+    {
+     "model": "CLA 250+ electric",
+     "before": 63700000,
+     "after": 63700000,
+     "rate": null,
+     "total": 1000000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "100만원 할인",
+     "edition": false
+    },
+    {
+     "model": "GLB 250+ electric",
+     "before": 69900000,
+     "after": 69900000,
+     "rate": null,
+     "total": 1000000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "100만원 할인",
+     "edition": false
+    },
+    {
+     "model": "GLC 300 4MATIC AMG Line electric",
+     "before": 90000000,
+     "after": 90000000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "GLC 300 4MATIC AMG Line+ electric",
+     "before": 94800000,
+     "after": 94800000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    }
+   ]
+  },
+  {
+   "year": "27년식",
+   "cls": "MBV",
+   "label": "V-Class",
+   "rows": [
+    {
+     "model": "V 300 d 4MATIC EXCLUSIVE",
+     "before": 124000000,
+     "after": 124000000,
+     "rate": null,
+     "total": null,
+     "mbf": "3.3%",
+     "lease": "",
+     "cq": "2%",
+     "remark": "사전계약 시 3%",
      "edition": false
     }
    ]
@@ -446,30 +712,6 @@
      "edition": false
     },
     {
-     "model": "A 220 Sedan (V177)",
-     "before": 49900000,
-     "after": 50500000,
-     "rate": 5,
-     "total": 2495000,
-     "mbf": "",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
-     "model": "AMG A 45 S 4MATIC+ (W177)",
-     "before": 80400000,
-     "after": 81400000,
-     "rate": 7,
-     "total": 5628000,
-     "mbf": "6.6%",
-     "lease": "4%",
-     "cq": "",
-     "remark": "MBF 기본할인 11%",
-     "edition": false
-    },
-    {
      "model": "AMG CLA 45 S 4MATIC+ (C118)",
      "before": 90600000,
      "after": 91800000,
@@ -487,10 +729,10 @@
      "after": 72000000,
      "rate": 13,
      "total": 9243000,
-     "mbf": "4.7%",
-     "lease": "4%",
+     "mbf": "6.6%",
+     "lease": "5%",
      "cq": "",
-     "remark": "MBF 기본할인 17%",
+     "remark": "MBF 기본할인 18%",
      "edition": false
     },
     {
@@ -499,7 +741,7 @@
      "after": 79500000,
      "rate": 9,
      "total": 7065000,
-     "mbf": "2.8%",
+     "mbf": "1.9%",
      "lease": "4%",
      "cq": "",
      "remark": "MBF 기본할인 13%",
@@ -542,10 +784,10 @@
      "after": 68300000,
      "rate": 10,
      "total": 6750000,
-     "mbf": "4.8%",
-     "lease": "4%",
+     "mbf": "",
+     "lease": "5%",
      "cq": "",
-     "remark": "MBF 기본할인 14%",
+     "remark": "MBF 할부·운용리스 추가 5% (MBF 기본할인 15%)",
      "edition": false
     },
     {
@@ -554,10 +796,10 @@
      "after": 65100000,
      "rate": 10,
      "total": 6430000,
-     "mbf": "4.8%",
-     "lease": "4%",
+     "mbf": "",
+     "lease": "5%",
      "cq": "",
-     "remark": "MBF 기본할인 14%",
+     "remark": "MBF 할부·운용리스 추가 5% (MBF 기본할인 15%)",
      "edition": false
     },
     {
@@ -566,10 +808,10 @@
      "after": null,
      "rate": 10,
      "total": 6630000,
-     "mbf": "4.8%",
-     "lease": "4%",
+     "mbf": "",
+     "lease": "5%",
      "cq": "",
-     "remark": "MBF 기본할인 14%",
+     "remark": "MBF 할부·운용리스 추가 5% (MBF 기본할인 15%)",
      "edition": true
     }
    ]
@@ -585,10 +827,10 @@
      "after": 143000000,
      "rate": 10,
      "total": 14160000,
-     "mbf": "2.9%",
+     "mbf": "2.1%",
      "lease": "",
      "cq": "",
-     "remark": "",
+     "remark": "2·3·4년 무이자",
      "edition": false
     },
     {
@@ -607,8 +849,8 @@
      "model": "E 200 AMG Line (ROF 에디션)",
      "before": 80930000,
      "after": null,
-     "rate": 12,
-     "total": 9711600,
+     "rate": 15,
+     "total": 12139500,
      "mbf": "5.7%",
      "lease": "4%",
      "cq": "",
@@ -846,7 +1088,7 @@
      "total": 36144000,
      "mbf": "",
      "lease": "",
-     "cq": "",
+     "cq": "7%",
      "remark": "캐시리텐션 9% 적용 / MBK WP 2년",
      "edition": false
     }
@@ -887,6 +1129,18 @@
      "after": 160000000,
      "rate": 9,
      "total": 14274000,
+     "mbf": "",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "AMG SL 63",
+     "before": 250000000,
+     "after": 250000000,
+     "rate": 9,
+     "total": 22500000,
      "mbf": "",
      "lease": "",
      "cq": "",
@@ -1158,7 +1412,7 @@
      "after": 118000000,
      "rate": 10,
      "total": 11660000,
-     "mbf": "3.0%",
+     "mbf": "4.0%",
      "lease": "",
      "cq": "1%",
      "remark": "",
@@ -1170,10 +1424,10 @@
      "after": 129000000,
      "rate": 12,
      "total": 15312000,
-     "mbf": "4.6%",
-     "lease": "4%",
+     "mbf": "6.6%",
+     "lease": "5%",
      "cq": "1%",
-     "remark": "MBF 기본할인 16%",
+     "remark": "MBF 기본할인 17%",
      "edition": false
     },
     {
@@ -1182,10 +1436,10 @@
      "after": 139000000,
      "rate": 12,
      "total": 16512000,
-     "mbf": "4.6%",
-     "lease": "4%",
+     "mbf": "6.6%",
+     "lease": "5%",
      "cq": "1%",
-     "remark": "MBF 기본할인 16%",
+     "remark": "MBF 기본할인 17%",
      "edition": false
     },
     {
@@ -1194,7 +1448,7 @@
      "after": 142500000,
      "rate": 15,
      "total": 21165000,
-     "mbf": "4.6%",
+     "mbf": "4.0%",
      "lease": "4%",
      "cq": "1%",
      "remark": "MBF 기본할인 19%",
@@ -1245,7 +1499,7 @@
      "mbf": "3.0%",
      "lease": "",
      "cq": "",
-     "remark": "",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1257,7 +1511,7 @@
      "mbf": "3.0%",
      "lease": "",
      "cq": "",
-     "remark": "",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1365,7 +1619,7 @@
      "mbf": "3.0%",
      "lease": "",
      "cq": "1%",
-     "remark": "",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1377,7 +1631,7 @@
      "mbf": "3.0%",
      "lease": "",
      "cq": "1%",
-     "remark": "",
+     "remark": "MBF 무이자 가능",
      "edition": false
     }
    ]
@@ -1393,10 +1647,10 @@
      "after": 110000000,
      "rate": 10,
      "total": 11000000,
-     "mbf": "2.9%",
-     "lease": "금리지원",
+     "mbf": "",
+     "lease": "1%",
      "cq": "",
-     "remark": "MBK WP 2년",
+     "remark": "MBF 할부·운용리스 추가 1% · MBK WP 2년",
      "edition": false
     },
     {
@@ -1405,10 +1659,10 @@
      "after": 106000000,
      "rate": 10,
      "total": 10600000,
-     "mbf": "2.9%",
-     "lease": "금리지원",
+     "mbf": "",
+     "lease": "1%",
      "cq": "",
-     "remark": "MBK WP 2년",
+     "remark": "MBF 할부·운용리스 추가 1% · MBK WP 2년",
      "edition": false
     },
     {
@@ -1417,10 +1671,10 @@
      "after": 141000000,
      "rate": 10,
      "total": 14080000,
-     "mbf": "2.9%",
-     "lease": "금리지원",
+     "mbf": "",
+     "lease": "1%",
      "cq": "",
-     "remark": "MBK WP 2년",
+     "remark": "MBF 할부·운용리스 추가 1% · MBK WP 2년",
      "edition": false
     },
     {
@@ -1429,10 +1683,10 @@
      "after": 166000000,
      "rate": 10,
      "total": 16460000,
-     "mbf": "2.9%",
-     "lease": "금리지원",
+     "mbf": "",
+     "lease": "1%",
      "cq": "",
-     "remark": "MBK WP 2년",
+     "remark": "MBF 할부·운용리스 추가 1% · MBK WP 2년",
      "edition": false
     },
     {
@@ -1441,10 +1695,10 @@
      "after": 192000000,
      "rate": 10,
      "total": 19060000,
-     "mbf": "2.9%",
-     "lease": "금리지원",
+     "mbf": "",
+     "lease": "1%",
      "cq": "",
-     "remark": "MBK WP 2년",
+     "remark": "MBF 할부·운용리스 추가 1% · MBK WP 2년",
      "edition": false
     },
     {
@@ -1467,8 +1721,8 @@
      "total": 0,
      "mbf": "",
      "lease": "",
-     "cq": "",
-     "remark": "MBK WP 2년",
+     "cq": "7%",
+     "remark": "캐시리텐션 9% 적용 / MBK WP 2년",
      "edition": false
     }
    ]
