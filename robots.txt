@@ -29,3 +29,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://benz1000.co.kr/sitemap.xml
+
+#DaumWebMasterTool:419fd2ec3f61d7e843221b962a6446163f4c7c09119d8faaa975469e5d840796:8E8zdFtPuKWBGgTlQXO7kQ==
