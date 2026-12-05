@@ -28,8 +28,8 @@ const M=[
 ['glb','suv','GLB',123,'Mercedes-Benz_The%20new%20GLB_Catalogue_20260813.pdf',[['GLB 250 4MATIC',7200]]],
 ['glc','suv','GLC',125,'The%20new%20GLC%20n%20GLC%20Coupe_Catalogue_20260424.pdf',[['GLC 300 4MATIC',7700],['GLC 220 d 4MATIC',8220],['GLC 300 4MATIC AVANTGARDE',8250],['GLC 300 4MATIC AMG Line',9550]]],
 ['glc-c','suv','GLC Coupé',134,'The%20new%20GLC%20n%20GLC%20Coupe_Catalogue_20260424.pdf',[['GLC 300 4MATIC Coupé',8000],['GLC 300 4MATIC Coupé AVANTGARDE',8660],['GLC 300 4MATIC Coupé AMG Line',9790]]],
-['gle','suv','GLE',141,'The%20new%20GLE_n_GLE_Coupe_Catalogue_20260619.pdf',[['GLE 350 4MATIC',11800],['GLE 300 d 4MATIC',11920],['GLE 450 4MATIC',12900],['GLE 450 4MATIC AMG Line',13900],['GLE 450 4MATIC AMG Line',null,1]]],
-['gle-c','suv','GLE Coupé',150,'The%20new%20GLE_n_GLE_Coupe_Catalogue_20260619.pdf',[['GLE 450 d 4MATIC Coupé AMG Line',13400],['GLE 450 4MATIC Coupé AMG Line',14250],['GLE 450 4MATIC Coupé',null,1]]],
+['gle','suv','GLE',141,'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf',[['GLE 350 4MATIC',11800],['GLE 300 d 4MATIC',11920],['GLE 450 4MATIC',12900],['GLE 450 4MATIC AMG Line',13900],['GLE 450 4MATIC AMG Line',13670,1]]],
+['gle-c','suv','GLE Coupé',150,'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf',[['GLE 450 d 4MATIC Coupé AMG Line',13400],['GLE 450 4MATIC Coupé AMG Line',14250],['GLE 450 4MATIC Coupé AMG Line',14080,1]]],
 ['gls','suv','GLS',158,'Mercedes-Benz_The%20new%20GLS_Catalogue_20260702.pdf',[['GLS 450 4MATIC AMG Line',15400],['GLS 450 d 4MATIC AMG Line',15400],['GLS 580 4MATIC AMG Line',19340],['GLS 450 4MATIC',null,1],['GLS 450 4MATIC 6인승',null,1],['GLS 450 4MATIC AMG Line',null,1],['GLS 450 4MATIC AMG Line 6인승',null,1]]],
 ['g','suv','G-Class',172,'The%20new%20G-Class_Catalogue_20260930.pdf',[['G 450 d',19970],['G 450 d MANUFAKTUR',22820]]],
 ['v','mpv','V-Class',178,'The%20new%20V-Class_catalogue_20261029.pdf',[['V 300 d 4MATIC EXCLUSIVE',12400]]],
@@ -55,7 +55,6 @@ const SOON=[
  ['c-ev','The all-new C-Class electric','27년식 · 국내 출시 예정',16],
  ['gla-ev','The new all-electric GLA','27년식 · 국내 출시 예정',20],
  ['c','The new C-Class','C 200 AVANTGARDE · AMG Line · 27년식',73],
- ['gle','The new GLE · GLE Coupé','GLE 450 4MATIC · 27년식',154],
  ['gls','The new GLS','6인승·7인승 구성 · 27년식',164],
  ['eqs','The new EQS','가격 공개 예정',47],
  ['amg-gt4','Mercedes-AMG GT 4-Door Coupé','GT 53 · GT 55 · 27년식',197],
@@ -64,6 +63,8 @@ const SOON=[
 ];
 const NEWS=[
  ['glb-ev','사전 예약','The all-new electric GLB','넉넉한 공간 그대로, 이제는 전기로. 가족의 일상부터 먼 길까지 함께하는 전기 SUV.','GLB 250+ electric · 6,990만원','https://www.mercedes-benz.co.kr/passengercars/campaigns/electric-glb-pre-order.html'],
+ ['gle','27년식 출시','The new GLE','더 대담해진 디자인과 한층 정교해진 기술, 27년식으로 새롭게 돌아온 대형 SUV.','GLE 450 4MATIC AMG Line · 1억 3,670만원',CAT_BASE+'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf'],
+ ['gle-c','27년식 출시','The new GLE Coupé','SUV의 존재감에 쿠페의 실루엣을 더한 27년식 GLE 쿠페.','GLE 450 4MATIC Coupé AMG Line · 1억 4,080만원',CAT_BASE+'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf'],
  ['cla-ev','사전 예약','The all-new electric CLA','감각적인 디자인과 첨단 기술을 담은 새로운 전기 세단.','CLA 200 electric · 5,290만원부터','https://www.mercedes-benz.co.kr/passengercars/campaigns/electric-cla-pre-order.html'],
  ['glc-ev','사전 예약','The all-new electric GLC','첨단 기술과 럭셔리, 일상의 활용성을 모두 갖춘 전기 SUV.','GLC 300 electric 4MATIC · 9,000만원부터','https://www.mercedes-benz.co.kr/passengercars/campaigns/electric-glc-pre-order.html'],
  ['v','사전 예약','The new V-Class','넉넉한 공간과 현대적인 디자인, 모두를 위한 라운지.','The new V-Class · 1억 2,400만원','https://www.mercedes-benz.co.kr/passengercars/campaigns/v-class-pre-order.html']

@@ -955,7 +955,7 @@ function render(){
 render();
 $('rail').innerHTML=SOON.map(s=>`<article class="scard"><a class="ph" href="#" data-open="${s[0]}"><img src="img/p${s[3]}.webp" alt="${esc(s[1])}" loading="lazy"></a><div class="bd"><small>COMING SOON</small><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><a class="pill white" data-sms="출시 알림 신청: ${esc(s[1])}%0A출시일·가격·사전계약 조건 나오면 알려주세요.">출시 알림 받기</a></div></article>`).join('');
 const seen=new Set();$('catlist').innerHTML=M.filter(m=>m[4]&&!seen.has(m[4])&&seen.add(m[4])).map(m=>`<a href="${CAT_BASE+m[4]}" target="_blank" rel="noopener noreferrer">${esc(m[2])}</a>`).join('');
-$('f-model').innerHTML+=CATS.slice(1).map(([k,v])=>`<optgroup label="${v}">`+M.filter(m=>m[1]===k).flatMap(m=>m[5].map(t=>`<option>${esc(t[0]+(t[2]&&t[1]==null?' (27년식)':'')+' · '+won(t[1]))}</option>`)).join('')+'</optgroup>').join('');
+$('f-model').innerHTML+=CATS.slice(1).map(([k,v])=>`<optgroup label="${v}">`+M.filter(m=>m[1]===k).flatMap(m=>m[5].map(t=>`<option>${esc(t[0]+(t[2]?' (27년식)':'')+' · '+won(t[1]))}</option>`)).join('')+'</optgroup>').join('');
 
 /* modal */
 const modal=$('modal');
