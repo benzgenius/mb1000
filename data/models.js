@@ -14,7 +14,7 @@ const M=[
 ['eqe','electric','EQE',41,'Mercedes-Benz_EQE_Catalogue_20260429.pdf',[['EQE 350+',11000]]],
 ['eqe-suv','electric','EQE SUV',43,'The%20new%20EQE%20SUV_Catalogue_20260424.pdf',[['EQE 350+ SUV',10600],['EQE 500 4MATIC SUV',14100]]],
 ['eqs','electric','The new EQS',47,'The%20new%20EQS_Catalogue_20260424.pdf',[['The new EQS',null]]],
-['eqs-suv','electric','EQS SUV',49,'Mercedes-Benz_The%20new%20EQS%20SUV_Catalogue_20260907.pdf',[['EQS 450 4MATIC SUV',16600],['EQS 580 4MATIC SUV',19200]]],
+['eqs-suv','electric','EQS SUV',49,'Mercedes-Benz_The%20new%20EQS%20SUV_Catalogue_20260907.pdf',[['EQS 450 4MATIC SUV',16790],['EQS 580 4MATIC SUV',19420]]],
 ['g-eq','electric','G-Class with EQ Technology',53,'G-Class%20with%20EQ%20Technology_Catalogue_20260424.pdf',[['G 580 with EQ Technology',21900],['G 580 with EQ Technology MANUFAKTUR',23850]]],
 ['a','sedan','A-Class',59,'Mercedes-Benz_A-Class_Catalogue_20260424.pdf',[['The new A-Class',4870]]],
 ['a-sedan','sedan','A-Class Sedan',61,'Mercedes-Benz_The%20new%20A-Class%20Sedan_Catalogue_20260424.pdf',[['The new A-Class Sedan',5050]]],
@@ -33,15 +33,15 @@ const M=[
 ['gls','suv','GLS',158,'Mercedes-Benz_The%20new%20GLS_Catalogue_20261118.pdf',[['GLS 450 4MATIC AMG Line',15400],['GLS 450 d 4MATIC AMG Line',15400],['GLS 580 4MATIC AMG Line',19340],['GLS 450 4MATIC',15510,1],['GLS 450 4MATIC 6인승',15200,1],['GLS 450 4MATIC AMG Line',16120,1],['GLS 450 4MATIC AMG Line 6인승',15810,1]]],
 ['g','suv','G-Class',172,'The%20new%20G-Class_Catalogue_20260930.pdf',[['G 450 d',19970],['G 450 d MANUFAKTUR',22820]]],
 ['v','mpv','V-Class',178,'The%20new%20V-Class_catalogue_20261029.pdf',[['V 300 d 4MATIC EXCLUSIVE',12400]]],
-['amg-a','amg','Mercedes-AMG A-Class',183,'The%20new%20Mercedes-AMG%20A-Class_Catalogue_20260522.pdf',[['AMG A 45 S 4MATIC+',8140]]],
+['amg-a','amg','Mercedes-AMG A-Class',183,'The%20new%20Mercedes-AMG%20A-Class_Catalogue_20260522.pdf',[['AMG A 45 S 4MATIC+',8230]]],
 ['amg-as','amg','Mercedes-AMG A-Class Sedan',185,'The%20new%20Mercedes-AMG%20A-Class%20Sedan_Catalogue_20260424.pdf',[['AMG A 35 4MATIC Sedan',6860]]],
 ['amg-cla','amg','Mercedes-AMG CLA',187,'The%20new%20Mercedes-AMG%20CLA_Catalogue_20260424.pdf',[['Mercedes-AMG CLA',9180]]],
 ['amg-e','amg','Mercedes-AMG E-Class',189,'Mercedes-AMG%20E-Class_Catalogue_20260519.pdf',[['AMG E 53 Hybrid 4MATIC+',14990]]],
 ['amg-s','amg','Mercedes-AMG S-Class','191b',null,[['AMG S 63 E Performance',29900]]],
 ['amg-cle','amg','Mercedes-AMG CLE',191,'The%20all-new%20AMG%20CLE%20Coupe_catalogue_20260921.pdf',[['AMG CLE 53 4MATIC+ Coupé',11060],['AMG CLE 53 4MATIC+ Cabriolet',11660]]],
 ['amg-gt4','amg','Mercedes-AMG GT 4-Door Coupé',195,'The%20new%20Mercedes-AMG%20GT%204Door_Catalogue_20260424.pdf',[['AMG GT 43 4MATIC+',16400],['AMG GT 55 4MATIC+ 4-Door',null,1],['AMG GT 53 4MATIC+ 4-Door',null,1]]],
-['amg-gt','amg','Mercedes-AMG GT Coupé',201,'The%20new%20Mercedes-AMG%20GT%20Coupe_Catalogue_260424.pdf',[['AMG GT 43 Coupé',14950],['AMG GT 55 4MATIC+ Coupé',21000]]],
-['amg-sl','amg','Mercedes-AMG SL',205,'Mercedes-AMG_SL_Catalogue_20261105.pdf',[['AMG SL 43',16000],['AMG SL 63 4MATIC+',25000]]],
+['amg-gt','amg','Mercedes-AMG GT Coupé',201,'The%20new%20Mercedes-AMG%20GT%20Coupe_Catalogue_260424.pdf',[['AMG GT 43 Coupé',14950],['AMG GT 55 4MATIC+ Coupé',21260]]],
+['amg-sl','amg','Mercedes-AMG SL',205,'Mercedes-AMG_SL_Catalogue_20261105.pdf',[['AMG SL 43',16180],['AMG SL 63 4MATIC+',25280]]],
 ['amg-glb','amg','Mercedes-AMG GLB',209,'The%20new%20Mercedes-AMG%20GLB_20260716.pdf',[['AMG GLB 35 4MATIC',7950]]],
 ['amg-glc','amg','Mercedes-AMG GLC',211,'The%20new%20Mercedes-AMG%20GLC%20n%20GLC%20Coupe_Catalogue_20260424.pdf',[['AMG GLC 43 4MATIC',10360],['AMG GLC 43 4MATIC Coupé',10830]]],
 ['amg-gle','amg','Mercedes-AMG GLE',215,'Mercedes-AMG%20GLE%20n%20GLE%20Coupe_Catalogue_20260619.pdf',[['AMG GLE 53 4MATIC+',16600],['AMG GLE 53 4MATIC+ Coupé',17000],['AMG GLE 53 4MATIC+',null,1],['AMG GLE 53 4MATIC+ Coupé',null,1]]],
@@ -50,7 +50,7 @@ const M=[
 ['my-s','maybach','Mercedes-Maybach S-Class',233,'The_new_Mercedes-Maybach_S-Class_Catalogue_20260811.pdf',[['Mercedes-Maybach S 580',31700],['Mercedes-Maybach S 580 MANUFAKTUR',33600],['Mercedes-Maybach S 680',40700]]],
 ['my-sl','maybach','Mercedes-Maybach SL',240,'The%20all-new%20Mercedes-Maybach%20SL_Catalogue_20260424.pdf',[['Mercedes-Maybach SL 680',34800]]],
 ['my-gls','maybach','Mercedes-Maybach GLS',242,'The%20new%20Mercedes-Maybach%20GLS_catalogue_20260622.pdf',[['Mercedes-Maybach GLS 600 4MATIC',29500],['Mercedes-Maybach GLS 600 MANUFAKTUR',33700],['Mercedes-Maybach GLS 600 4MATIC',null,1]]],
-['my-eqs','maybach','Mercedes-Maybach EQS SUV',249,'The%20all-new%20Mercedes-Maybach%20EQS%20SUV_Catalogue_20260519.pdf',[['Mercedes-Maybach EQS 680 SUV',23500]]]
+['my-eqs','maybach','Mercedes-Maybach EQS SUV',249,'The%20all-new%20Mercedes-Maybach%20EQS%20SUV_Catalogue_20260519.pdf',[['Mercedes-Maybach EQS 680 SUV',23760]]]
 ];
 const SOON=[
  ['c-ev','The all-new C-Class electric','27년식 · 국내 출시 예정',16],
