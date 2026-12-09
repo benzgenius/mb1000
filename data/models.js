@@ -1,4 +1,4 @@
-// 차종·트림·가격 데이터 (세일즈북 2026.10.27 가격표 기준)
+// 차종·트림·가격 데이터 (세일즈북 2026.12.08 · 가격표 2026.11.16 기준)
 const CAT_BASE='https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/';
 const CATS=[['all','전체'],['electric','Electric'],['sedan','세단·해치백'],['coupe','쿠페·카브리올레'],['suv','SUV·오프로더'],['mpv','MPV'],['amg','Mercedes-AMG'],['maybach','Mercedes-Maybach']];
 const CATNAME=Object.fromEntries(CATS);
@@ -30,13 +30,14 @@ const M=[
 ['glc-c','suv','GLC Coupé',134,'The%20new%20GLC%20n%20GLC%20Coupe_Catalogue_20260424.pdf',[['GLC 300 4MATIC Coupé',8000],['GLC 300 4MATIC Coupé AVANTGARDE',8660],['GLC 300 4MATIC Coupé AMG Line',9790]]],
 ['gle','suv','GLE',141,'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf',[['GLE 350 4MATIC',11800],['GLE 300 d 4MATIC',11920],['GLE 450 4MATIC',12900],['GLE 450 4MATIC AMG Line',13900],['GLE 450 4MATIC AMG Line',13670,1]]],
 ['gle-c','suv','GLE Coupé',150,'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf',[['GLE 450 d 4MATIC Coupé AMG Line',13400],['GLE 450 4MATIC Coupé AMG Line',14250],['GLE 450 4MATIC Coupé AMG Line',14080,1]]],
-['gls','suv','GLS',158,'Mercedes-Benz_The%20new%20GLS_Catalogue_20260702.pdf',[['GLS 450 4MATIC AMG Line',15400],['GLS 450 d 4MATIC AMG Line',15400],['GLS 580 4MATIC AMG Line',19340],['GLS 450 4MATIC',null,1],['GLS 450 4MATIC 6인승',null,1],['GLS 450 4MATIC AMG Line',null,1],['GLS 450 4MATIC AMG Line 6인승',null,1]]],
+['gls','suv','GLS',158,'Mercedes-Benz_The%20new%20GLS_Catalogue_20261118.pdf',[['GLS 450 4MATIC AMG Line',15400],['GLS 450 d 4MATIC AMG Line',15400],['GLS 580 4MATIC AMG Line',19340],['GLS 450 4MATIC',15510,1],['GLS 450 4MATIC 6인승',15200,1],['GLS 450 4MATIC AMG Line',16120,1],['GLS 450 4MATIC AMG Line 6인승',15810,1]]],
 ['g','suv','G-Class',172,'The%20new%20G-Class_Catalogue_20260930.pdf',[['G 450 d',19970],['G 450 d MANUFAKTUR',22820]]],
 ['v','mpv','V-Class',178,'The%20new%20V-Class_catalogue_20261029.pdf',[['V 300 d 4MATIC EXCLUSIVE',12400]]],
 ['amg-a','amg','Mercedes-AMG A-Class',183,'The%20new%20Mercedes-AMG%20A-Class_Catalogue_20260522.pdf',[['AMG A 45 S 4MATIC+',8140]]],
 ['amg-as','amg','Mercedes-AMG A-Class Sedan',185,'The%20new%20Mercedes-AMG%20A-Class%20Sedan_Catalogue_20260424.pdf',[['AMG A 35 4MATIC Sedan',6860]]],
 ['amg-cla','amg','Mercedes-AMG CLA',187,'The%20new%20Mercedes-AMG%20CLA_Catalogue_20260424.pdf',[['Mercedes-AMG CLA',9180]]],
 ['amg-e','amg','Mercedes-AMG E-Class',189,'Mercedes-AMG%20E-Class_Catalogue_20260519.pdf',[['AMG E 53 Hybrid 4MATIC+',14990]]],
+['amg-s','amg','Mercedes-AMG S-Class','191b',null,[['AMG S 63 E Performance',29900]]],
 ['amg-cle','amg','Mercedes-AMG CLE',191,'The%20all-new%20AMG%20CLE%20Coupe_catalogue_20260921.pdf',[['AMG CLE 53 4MATIC+ Coupé',11060],['AMG CLE 53 4MATIC+ Cabriolet',11660]]],
 ['amg-gt4','amg','Mercedes-AMG GT 4-Door Coupé',195,'The%20new%20Mercedes-AMG%20GT%204Door_Catalogue_20260424.pdf',[['AMG GT 43 4MATIC+',16400],['AMG GT 55 4MATIC+ 4-Door',null,1],['AMG GT 53 4MATIC+ 4-Door',null,1]]],
 ['amg-gt','amg','Mercedes-AMG GT Coupé',201,'The%20new%20Mercedes-AMG%20GT%20Coupe_Catalogue_260424.pdf',[['AMG GT 43 Coupé',14950],['AMG GT 55 4MATIC+ Coupé',21000]]],
@@ -55,13 +56,13 @@ const SOON=[
  ['c-ev','The all-new C-Class electric','27년식 · 국내 출시 예정',16],
  ['gla-ev','The new all-electric GLA','27년식 · 국내 출시 예정',20],
  ['c','The new C-Class','C 200 AVANTGARDE · AMG Line · 27년식',73],
- ['gls','The new GLS','6인승·7인승 구성 · 27년식',164],
  ['eqs','The new EQS','가격 공개 예정',47],
  ['amg-gt4','Mercedes-AMG GT 4-Door Coupé','GT 53 · GT 55 · 27년식',197],
  ['amg-gle','Mercedes-AMG GLE · GLE Coupé','AMG GLE 53 4MATIC+ · 27년식',217],
  ['my-gls','Mercedes-Maybach GLS','GLS 600 4MATIC · 27년식',242]
 ];
 const NEWS=[
+ ['gls','27년식 출시','The new GLS','한층 대담해진 얼굴과 새로운 실내, 27년식으로 돌아온 7인승 플래그십 SUV.','GLS 450 4MATIC · 1억 5,200만원부터',CAT_BASE+'Mercedes-Benz_The%20new%20GLS_Catalogue_20261118.pdf'],
  ['glb-ev','사전 예약','The all-new electric GLB','넉넉한 공간 그대로, 이제는 전기로. 가족의 일상부터 먼 길까지 함께하는 전기 SUV.','GLB 250+ electric · 6,990만원','https://www.mercedes-benz.co.kr/passengercars/campaigns/electric-glb-pre-order.html'],
  ['gle','27년식 출시','The new GLE','더 대담해진 디자인과 한층 정교해진 기술, 27년식으로 새롭게 돌아온 대형 SUV.','GLE 450 4MATIC AMG Line · 1억 3,670만원',CAT_BASE+'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf'],
  ['gle-c','27년식 출시','The new GLE Coupé','SUV의 존재감에 쿠페의 실루엣을 더한 27년식 GLE 쿠페.','GLE 450 4MATIC Coupé AMG Line · 1억 4,080만원',CAT_BASE+'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf'],
