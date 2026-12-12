@@ -13,7 +13,7 @@ const M=[
 ['glc-ev','electric','The all-new electric GLC',36,'The%20all-new%20electric%20GLC_catalogue_20261016.pdf',[['GLC 300 electric 4MATIC AMG Line',9000],['GLC 300 electric 4MATIC AMG Line+',9480]]],
 ['eqe','electric','EQE',41,'Mercedes-Benz_EQE_Catalogue_20260429.pdf',[['EQE 350+',11000]]],
 ['eqe-suv','electric','EQE SUV',43,'The%20new%20EQE%20SUV_Catalogue_20260424.pdf',[['EQE 350+ SUV',10600],['EQE 500 4MATIC SUV',14100]]],
-['eqs','electric','The new EQS',47,'The%20new%20EQS_Catalogue_20260424.pdf',[['The new EQS',null]]],
+['eqs','electric','The new EQS',47,'The%20new%20EQS_Catalogue_20260424.pdf',[['EQS 400',15900]]],
 ['eqs-suv','electric','EQS SUV',49,'Mercedes-Benz_The%20new%20EQS%20SUV_Catalogue_20260907.pdf',[['EQS 450 4MATIC SUV',16790],['EQS 580 4MATIC SUV',19420]]],
 ['g-eq','electric','G-Class with EQ Technology',53,'G-Class%20with%20EQ%20Technology_Catalogue_20260424.pdf',[['G 580 with EQ Technology',21900],['G 580 with EQ Technology MANUFAKTUR',23850]]],
 ['a','sedan','A-Class',59,'Mercedes-Benz_A-Class_Catalogue_20260424.pdf',[['The new A-Class',4870]]],
@@ -56,12 +56,15 @@ const SOON=[
  ['c-ev','The all-new C-Class electric','27년식 · 국내 출시 예정',16],
  ['gla-ev','The new all-electric GLA','27년식 · 국내 출시 예정',20],
  ['c','The new C-Class','C 200 AVANTGARDE · AMG Line · 27년식',73],
- ['eqs','The new EQS','가격 공개 예정',47],
  ['amg-gt4','Mercedes-AMG GT 4-Door Coupé','GT 53 · GT 55 · 27년식',197],
- ['amg-gle','Mercedes-AMG GLE · GLE Coupé','AMG GLE 53 4MATIC+ · 27년식',217],
- ['my-gls','Mercedes-Maybach GLS','GLS 600 4MATIC · 27년식',242]
+ ['amg-gle','Mercedes-AMG GLE · GLE Coupé','AMG GLE 53 4MATIC+ · 27년식',215],
+ ['my-gls','Mercedes-Maybach GLS','GLS 600 4MATIC · 27년식',242],
+ ['amg-gt-suv','Mercedes-AMG GT SUV','전기 · 최고 1,153마력 · 국내 출시 예정','n-amggtsuv'],
+ ['amg-c53-ev','Mercedes-AMG C 53 electric','전기 · 최고 680마력 · 국내 출시 예정','n-amgc53ev'],
+ ['vle','The all-new VLE','전기 럭셔리 MPV · 국내 출시 예정','n-vle']
 ];
 const NEWS=[
+ ['eqs','27년식 가격 공개','The new EQS','더 정교해진 디자인과 향상된 주행거리, 27년식으로 돌아온 전기 플래그십 세단.','EQS 400 · 1억 5,900만원',CAT_BASE+'The%20new%20EQS_Catalogue_20260424.pdf'],
  ['gls','27년식 출시','The new GLS','한층 대담해진 얼굴과 새로운 실내, 27년식으로 돌아온 7인승 플래그십 SUV.','GLS 450 4MATIC · 1억 5,200만원부터',CAT_BASE+'Mercedes-Benz_The%20new%20GLS_Catalogue_20261118.pdf'],
  ['glb-ev','사전 예약','The all-new electric GLB','넉넉한 공간 그대로, 이제는 전기로. 가족의 일상부터 먼 길까지 함께하는 전기 SUV.','GLB 250+ electric · 6,990만원','https://www.mercedes-benz.co.kr/passengercars/campaigns/electric-glb-pre-order.html'],
  ['gle','27년식 출시','The new GLE','더 대담해진 디자인과 한층 정교해진 기술, 27년식으로 새롭게 돌아온 대형 SUV.','GLE 450 4MATIC AMG Line · 1억 3,670만원',CAT_BASE+'The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf'],
