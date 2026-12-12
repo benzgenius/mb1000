@@ -911,8 +911,8 @@ img{-webkit-user-drag:none;pointer-events:auto}
     <p class="note" style="margin:14px 20px 20px">어프로치북(THE SALES BOOK 2026.10) 기준입니다. 가격은 권장소비자가(2026.10.27 가격표, 옵션가 제외)이며 사양은 연식·재고에 따라 다를 수 있습니다.</p>
   </div>
 </div>
-<script src="data/models.js"></script>
-<script src="data/book.js"></script>
+<script src="data/models.js?v=20261212"></script>
+<script src="data/book.js?v=20261212"></script>
 <script>
 /* ===== 연락처·링크 설정 (여기만 바꾸면 전체 반영) ===== */
 const PHONE='01063373652';
@@ -943,7 +943,7 @@ function show(i){slides[cur].classList.remove('on');dots.children[cur].classList
 show(0);
 
 /* home lists */
-$('news').innerHTML=NEWS.map(n=>{const m=byId[n[0]];return`<article class="ncard"><a class="ph" href="#" data-open="${n[0]}"><img src="img/p${m[3]}.webp" alt="${esc(n[2])}" loading="lazy"></a><div class="tag">${n[1]}</div><h3>${esc(n[2])}</h3><p>${esc(n[3])}</p><div class="pr">${esc(n[4])}</div><div class="acts"><a class="lnk" data-sms="사전예약 문의: ${esc(n[2])}">사전예약 문의</a><a class="lnk g" href="${n[5]}" target="_blank" rel="noopener">공식 안내 ↗</a></div></article>`}).join('');
+$('news').innerHTML=NEWS.map(n=>{const m=byId[n[0]];return`<article class="ncard"><a class="ph" href="#" data-open="${n[0]}"><img src="img/p${m[3]}.webp?v=1212" alt="${esc(n[2])}" loading="lazy"></a><div class="tag">${n[1]}</div><h3>${esc(n[2])}</h3><p>${esc(n[3])}</p><div class="pr">${esc(n[4])}</div><div class="acts"><a class="lnk" data-sms="사전예약 문의: ${esc(n[2])}">사전예약 문의</a><a class="lnk g" href="${n[5]}" target="_blank" rel="noopener">공식 안내 ↗</a></div></article>`}).join('');
 let curCat='all';const tabs=$('tabs'),grid=$('grid'),q=$('q');
 tabs.innerHTML=CATS.map(([k,v])=>`<button role="tab" data-c="${k}" class="${k==='all'?'on':''}">${v}</button>`).join('');
 tabs.onclick=e=>{const b=e.target.closest('button');if(b)setCat(b.dataset.c)};
@@ -954,12 +954,12 @@ function render(){
   const s=norm(q.value.trim());
   const list=M.filter(m=>(curCat==='all'||m[1]===curCat)&&(!s||norm(m[2]+m[5].map(t=>t[0]).join('')).includes(s)));
   grid.innerHTML=list.map(m=>{const p=minP(m),n=m[5].length,ev=m[1]==='electric'||/EQ|electric/.test(m[2]);
-    return`<a class="mcard" href="#" data-open="${m[0]}"><div class="ph">${p==null?'<span class="badge">출시 예정</span>':ev?'<span class="badge ev">EV</span>':''}<img src="img/p${m[3]}.webp" alt="${esc(m[2])}" loading="lazy"></div><div class="cat">${CATNAME[m[1]]} · 트림 ${n}개</div><h3>${esc(m[2])}</h3><div class="from">${p?won(p)+'~<em>권장소비자가</em>':'가격 문의'}</div><span class="more">트림·가격 보기</span></a>`}).join('');
+    return`<a class="mcard" href="#" data-open="${m[0]}"><div class="ph">${p==null?'<span class="badge">출시 예정</span>':ev?'<span class="badge ev">EV</span>':''}<img src="img/p${m[3]}.webp?v=1212" alt="${esc(m[2])}" loading="lazy"></div><div class="cat">${CATNAME[m[1]]} · 트림 ${n}개</div><h3>${esc(m[2])}</h3><div class="from">${p?won(p)+'~<em>권장소비자가</em>':'가격 문의'}</div><span class="more">트림·가격 보기</span></a>`}).join('');
   $('empty').hidden=!!list.length;
   $('count').textContent=list.length+'개 모델 · '+list.reduce((a,m)=>a+m[5].length,0)+'개 트림';
 }
 render();
-$('rail').innerHTML=SOON.map(s=>`<article class="scard"><a class="ph" href="#" data-open="${s[0]}"><img src="img/p${s[3]}.webp" alt="${esc(s[1])}" loading="lazy"></a><div class="bd"><small>COMING SOON</small><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><a class="pill white" data-sms="출시 알림 신청: ${esc(s[1])}%0A출시일·가격·사전계약 조건 나오면 알려주세요.">출시 알림 받기</a></div></article>`).join('');
+$('rail').innerHTML=SOON.map(s=>`<article class="scard"><a class="ph" href="#" data-open="${s[0]}"><img src="img/p${s[3]}.webp?v=1212" alt="${esc(s[1])}" loading="lazy"></a><div class="bd"><small>COMING SOON</small><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><a class="pill white" data-sms="출시 알림 신청: ${esc(s[1])}%0A출시일·가격·사전계약 조건 나오면 알려주세요.">출시 알림 받기</a></div></article>`).join('');
 const seen=new Set();$('catlist').innerHTML=M.filter(m=>m[4]&&!seen.has(m[4])&&seen.add(m[4])).map(m=>`<a href="${CAT_BASE+m[4]}" target="_blank" rel="noopener noreferrer">${esc(m[2])}</a>`).join('');
 $('f-model').innerHTML+=CATS.slice(1).map(([k,v])=>`<optgroup label="${v}">`+M.filter(m=>m[1]===k).flatMap(m=>m[5].map(t=>`<option>${esc(t[0]+(t[2]?' (27년식)':'')+' · '+won(t[1]))}</option>`)).join('')+'</optgroup>').join('');
 
@@ -1123,7 +1123,7 @@ function renderReport(){
   $('rNav').innerHTML=(R.sections||[]).map(s=>`<a href="#r-${esc(s.id)}" data-rs="${esc(s.id)}">${esc(s.title)}</a>`).join('');
   $('rSecs').innerHTML=(R.sections||[]).map(s=>`<div class="rsec" id="r-${esc(s.id)}"><div><div class="tag">${esc(s.tag||'')}</div><h2>${esc(s.title)}</h2></div><div>${(s.body||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${(s.points||[]).length?'<ul>'+s.points.map(p=>`<li>${esc(p)}</li>`).join('')+'</ul>':''}</div></div>`).join('');
   const f=(R.focus||[]).filter(x=>byId[x.id]);$('rFocusWrap').hidden=!f.length;
-  $('rFocus').innerHTML=f.map(x=>{const m=byId[x.id],p=minP(m);return`<article class="ncard"><a class="ph" href="#" data-open="${m[0]}"><img src="img/p${m[3]}.webp" alt="${esc(m[2])}" loading="lazy"></a><div class="tag">${CATNAME[m[1]]}</div><h3>${esc(m[2])}</h3><p>${esc(x.why)}</p><div class="pr">${p?won(p)+'부터':'가격 문의'}</div><div class="acts"><a class="lnk" data-sms="이번 달 조건 문의: ${esc(m[2])}">이번 달 조건 받기</a></div></article>`}).join('');
+  $('rFocus').innerHTML=f.map(x=>{const m=byId[x.id],p=minP(m);return`<article class="ncard"><a class="ph" href="#" data-open="${m[0]}"><img src="img/p${m[3]}.webp?v=1212" alt="${esc(m[2])}" loading="lazy"></a><div class="tag">${CATNAME[m[1]]}</div><h3>${esc(m[2])}</h3><p>${esc(x.why)}</p><div class="pr">${p?won(p)+'부터':'가격 문의'}</div><div class="acts"><a class="lnk" data-sms="이번 달 조건 문의: ${esc(m[2])}">이번 달 조건 받기</a></div></article>`}).join('');
   bindLinks($('rFocus'));
 }
 $('rNav').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const el=$('r-'+a.dataset.rs);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-130,behavior:'smooth'})};
