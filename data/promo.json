@@ -83,6 +83,18 @@
      "edition": false
     },
     {
+     "model": "E 220 d 4MATIC AVANTGARDE",
+     "before": 87500000,
+     "after": 87500000,
+     "rate": 6,
+     "total": 5250000,
+     "mbf": "7.43%",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
      "model": "E 300 4MATIC EXCLUSIVE",
      "before": 94800000,
      "after": 94800000,
@@ -104,6 +116,18 @@
      "lease": "",
      "cq": "",
      "remark": "벤츠파이낸셜 이용 시 +4% (총 14%) · 24개월 무이자 가능 · E 300 미만 벤츠 트레이드인 시 +7% 추가 (재구매 1% · 트레이드인 1% · 트레이드업 5%), 최대 21%",
+     "edition": false
+    },
+    {
+     "model": "E 350 e 4MATIC EXCLUSIVE",
+     "before": 101100000,
+     "after": 101100000,
+     "rate": 7,
+     "total": 7077000,
+     "mbf": "7.43%",
+     "lease": "",
+     "cq": "",
+     "remark": "",
      "edition": false
     },
     {
@@ -137,6 +161,18 @@
    "cls": "SUV",
    "label": "SUV·G-Class",
    "rows": [
+    {
+     "model": "GLC 220 d 4MATIC",
+     "before": 82200000,
+     "after": 82200000,
+     "rate": 5,
+     "total": 4110000,
+     "mbf": "",
+     "lease": "",
+     "cq": "1%",
+     "remark": "",
+     "edition": false
+    },
     {
      "model": "GLC 300",
      "before": 77000000,
@@ -195,6 +231,30 @@
      "lease": "",
      "cq": "1%",
      "remark": "벤츠파이낸셜 이용 시 +1% (총 12%)",
+     "edition": false
+    },
+    {
+     "model": "AMG GLC 53 4MATIC+",
+     "before": 105100000,
+     "after": 105100000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "1%",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "AMG GLC 53 4MATIC+ Coupé",
+     "before": 109800000,
+     "after": 109800000,
+     "rate": null,
+     "total": null,
+     "mbf": "",
+     "lease": "",
+     "cq": "1%",
+     "remark": "",
      "edition": false
     },
     {
@@ -414,6 +474,18 @@
      "after": 212600000,
      "rate": 2,
      "total": 4252000,
+     "mbf": "7.63%",
+     "lease": "",
+     "cq": "",
+     "remark": "",
+     "edition": false
+    },
+    {
+     "model": "AMG GT 63 S E Performance",
+     "before": 283100000,
+     "after": 283100000,
+     "rate": null,
+     "total": null,
      "mbf": "7.63%",
      "lease": "",
      "cq": "",
