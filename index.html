@@ -245,7 +245,7 @@ form.q{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
 .ptable h3{font-family:var(--serif);font-weight:400;font-size:26px}
 .ptable .th small{font-size:12px;color:var(--muted)}
 .ptable table{width:100%;border-collapse:collapse;font-size:15px}
-.ptable table{table-layout:fixed}.ptable th:nth-child(1){width:27%}.ptable th:nth-child(2){width:12%}.ptable th:nth-child(3){width:12%}.ptable th:nth-child(4){width:13%}.ptable th:nth-child(5){width:14%}.ptable th:nth-child(6){width:22%}
+.ptable table{table-layout:fixed}.ptable th:nth-child(1){width:25%}.ptable th:nth-child(2){width:12%}.ptable th:nth-child(3){width:43%}.ptable th:nth-child(4){width:20%}
 .ptable th{font-size:12px;color:var(--muted);font-weight:500;text-align:right;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 .ptable th:first-child{text-align:left;padding-left:0}
 .ptable td{padding:16px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
@@ -267,7 +267,17 @@ form.q{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
 .ptable td .mbf{display:block;font-size:13px}.ptable td .mbf em{font-style:normal;color:var(--blue);font-weight:500}
 .tagx{display:inline-block;font-size:11px;padding:1px 6px;border-radius:2px;margin:2px 4px 2px 0;white-space:nowrap}
 .tagx.ed{background:#fbe9e9;color:#b3261e}.tagx.cq{background:#eaf6ee;color:#0a7d34}.tagx.rm{background:#f2f7fc;color:#004f8f;white-space:normal}
-.ptable td.rmk{text-align:left;font-size:12px}
+.ptable td.rmk{text-align:left;font-size:12px}.ptable td:nth-child(3){text-align:left}
+.dl{display:grid;grid-template-columns:minmax(0,1.5fr) 52px minmax(0,1.15fr) minmax(0,1.25fr);gap:8px;align-items:center;padding:9px 12px;text-align:right;background:#f6f6f6;white-space:nowrap}
+.dl+.dl{margin-top:4px}.dl>span:first-child{text-align:left;font-size:13px;font-weight:500;white-space:normal;line-height:1.35}.dl small{display:block;font-size:11px;font-weight:400;color:var(--muted)}
+.dl .r{font-size:18px;font-weight:500;color:#c0392b}.dl .a{font-size:14px;color:#c0392b}.dl .p{font-weight:500}
+.dl.fi{background:#eaf3fb}.dl.fi>span:first-child,.dl.fi .r,.dl.fi .a{color:#004f8f}
+@media (max-width:1100px){.ptable .wf{display:none}.ptable .wm{display:inline}
+  .ptable thead{display:none}.ptable table,.ptable tbody{display:block}.ptable tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:14px 0;border-bottom:1px solid var(--line)}
+  .ptable td:nth-child(n+3){grid-column:1/-1}.ptable td:nth-child(1){font-size:15px;font-weight:500}.ptable td:nth-child(2){font-size:14px;white-space:nowrap}.ptable td:nth-child(2)::before{content:'차량가 ';font-size:11px;color:var(--muted)}
+  .ptable td{padding:3px 0;border-bottom:0;overflow-wrap:anywhere}.ptable td.rmk:empty{display:none}.dl{grid-template-columns:minmax(0,1.35fr) 42px minmax(0,1fr) minmax(0,1.05fr);gap:6px;padding:9px 10px}.dl .r{font-size:17px}.dl .a{font-size:13px}.dl .p{font-size:14px}.ptable .sbtn{padding:6px 6px;font-size:12px;white-space:normal}
+}
+@media (max-width:380px){.dl{grid-template-columns:minmax(0,1.2fr) 36px minmax(0,1fr) minmax(0,1.05fr);gap:4px;padding:9px 8px}.dl .r{font-size:15px}.dl .a{font-size:12px}.dl .p{font-size:13px}}
 /* Stock */
 .sgroup{border-top:1px solid #000;margin-bottom:36px}
 .sgroup h3{font-family:var(--serif);font-weight:400;font-size:22px;padding:16px 0 4px}
@@ -470,9 +480,6 @@ img{-webkit-user-drag:none;pointer-events:auto}
   .who-txt{text-align:center}.who-txt blockquote{text-align:left}.who-txt .btns{justify-content:center}.cinfo{text-align:left}
   .cat-list{grid-template-columns:1fr}
   .ptable table{font-size:13px}
-  .ptable th:nth-child(2),.ptable td:nth-child(2),.ptable th:nth-child(6),.ptable td:nth-child(6){display:none}
-  .ptable th:nth-child(1){width:36%}.ptable th:nth-child(3){width:16%}.ptable th:nth-child(4){width:22%}.ptable th:nth-child(5){width:26%}
-  .ptable td,.ptable th{padding:12px 4px;overflow-wrap:anywhere}.ptable td.final{white-space:normal}.ptable .sbtn{padding:6px 6px;font-size:12px;white-space:normal}
   .qwrap{grid-template-columns:minmax(0,1fr)}
   .gloss{grid-template-columns:1fr 1fr}
   .phead{padding:56px 0 44px}
@@ -707,9 +714,9 @@ img{-webkit-user-drag:none;pointer-events:auto}
   <section class="sec" style="padding-top:56px"><div class="wrap">
     <div class="notice" id="pNotice"></div>
     <div class="gloss">
-      <div><b>기본할인</b><span>누구나 받는 이번 달 기본 할인율</span></div>
+      <div><b>현금 할인</b><span>누구나 받는 이번 달 기본 할인율</span></div>
+      <div><b>벤츠파이낸셜 이용 시</b><span>기본할인 + 벤츠파이낸셜 추가 혜택을 더한 할인율</span></div>
       <div><b>MBF 할부 금리</b><span>벤츠파이낸셜 할부 이용 시 금리</span></div>
-      <div><b>운용리스 추가</b><span>벤츠파이낸셜 운용리스 이용 시 추가 할인</span></div>
       <div><b>타 브랜드 +</b><span>다른 브랜드 차량 보유 시 추가 혜택(콘퀘스트)</span></div>
       <div><b>MBK WP</b><span>메르세데스-벤츠 워런티 패키지(보증 연장)</span></div>
     </div>
@@ -812,7 +819,7 @@ img{-webkit-user-drag:none;pointer-events:auto}
   </div></section>
 
   <section class="sec"><div class="wrap">
-    <div class="sec-hd"><div><div class="eyebrow">Installment</div><h2>벤츠 신한카드 할부 금리</h2></div><p>2026년 12월 기준입니다. 신청 시점의 적용 금리와 조건을 꼭 확인해 주세요.</p></div>
+    <div class="sec-hd"><div><div class="eyebrow">Installment</div><h2>벤츠 신한카드 할부 금리</h2></div><p>2027년 1월 기준입니다. 신청 시점의 적용 금리와 조건을 꼭 확인해 주세요.</p></div>
     <div class="rates"><div><span>12개월</span><b>연 4.3%</b></div><div><span>24개월</span><b>연 4.4%</b></div><div><span>36개월</span><b>연 4.5%</b></div><div><span>48개월</span><b>연 4.6%</b></div><div><span>60개월</span><b>연 4.7%</b></div></div>
     <div style="margin-top:40px;display:flex;gap:10px;flex-wrap:wrap"><a class="pill kakao" data-kakao>카드 결제 상담하기</a><a class="pill line" href="https://www.shinhancard.com/mob/MOBFM001N/MOBFM001C01.shc" target="_blank" rel="noopener">기프트 옵션 신청 ↗</a></div>
   </div></section>
@@ -1050,7 +1057,7 @@ let PROMO=null,STOCK=null,MOU=null,REPORT=null;
 
 /* price */
 let pCat='all',pYear='27년식';
-const wn=v=>v==null?'-':`<span class="wf">${Math.round(v).toLocaleString('ko-KR')}원</span><span class="wm">${Math.round(v/1000)/10}만원</span>`;
+const wn=v=>v==null?'-':`<span class="wf">${Math.round(v).toLocaleString('ko-KR')}원</span><span class="wm">${(Math.round(v/1000)/10).toLocaleString('ko-KR')}만원</span>`;
 /* 재고 → 출고 시기 */
 const snk=s=>String(s).toLowerCase().replace(/\((?:[a-z]\d{3}|cy\d+\/\d+)\)/g,'').replace(/mercedes-amg/g,'amg').replace(/mercedes-maybach/g,'maybach').replace(/4matic\+?/g,'').replace(/airmatic®?/g,'').replace(/coupé/g,'coupe').replace(/\bexcl\b/g,'exclusive').replace(/\bav\b/g,'avantgarde').replace(/\bswb\b/g,'').replace(/[^a-z0-9가-힣+]+/g,' ').trim().split(' ').filter(Boolean);
 const skey=t=>[...t].sort().join(' ');let SIDX=null;
@@ -1076,11 +1083,12 @@ function renderPrice(){
   const PKEYS=new Set(G.flatMap(g=>g.rows.map(r=>g.year+'|'+skey(snk(r.model)))));
   const s=norm($('pq').value.trim());let n=0;
   const html=(s?G:gs).filter(x=>s||pCat==='all'||x.cls===pCat).map(x=>{const rows=x.rows.filter(r=>!s||norm(r.model).includes(s));if(!rows.length)return'';n+=rows.length;
-    return`<div class="ptable"><div class="th"><h3>${esc(x.label)}</h3><small>${esc(x.year)} · ${rows.length}개 모델</small></div><table><thead><tr><th>모델</th><th>차량가</th><th>기본할인</th><th>할인 금액</th><th>예상 차량가</th><th style="text-align:left">벤츠파이낸셜 · 추가 혜택</th></tr></thead><tbody>`+
-    rows.map(r=>{const st=r.edition?null:stockFor(x.year,r.model,PKEYS);const base=r.after||r.before;const fin=(r.total!=null&&base)?base-r.total:null;
+    return`<div class="ptable"><div class="th"><h3>${esc(x.label)}</h3><small>${esc(x.year)} · ${rows.length}개 모델</small></div><table><thead><tr><th>모델</th><th>차량가</th><th style="text-align:left">할인 조건 (할인율 · 할인 금액 · 예상 차량가)</th><th style="text-align:left">할부 금리 · 추가 혜택</th></tr></thead><tbody>`+
+    rows.map(r=>{const st=r.edition?null:stockFor(x.year,r.model,PKEYS);const base=r.after||r.before;const ln=(c,l,sub,q,t)=>`<div class="dl${c}"><span>${l}${sub?`<small>${sub}</small>`:''}</span><span class="r">${q?q+'%':''}</span><span class="a">-${wn(t)}</span><span class="p">${wn(base-t)}</span></div>`;
+      const dc=r.total&&base?ln('','현금 할인',r.rate?'기본할인':'',r.rate,r.total)+(r.fin||[]).map(f=>ln(' fi',esc(f.label),`기본 ${r.rate}% + 추가 ${f.rate-r.rate}%`,f.rate,f.total)).join(''):'<a class="sbtn" data-sms="이번 달 조건 문의: '+esc(r.model)+' ('+esc(x.year)+')">조건 받기</a>';
       const mb=[r.mbf?`<span class="mbf">할부 금리 <em>${esc(r.mbf)}</em></span>`:'',r.lease?`<span class="mbf">운용리스 <em>${/^\d/.test(r.lease)?'추가 '+esc(r.lease):esc(r.lease)}</em></span>`:''].join('');
       const tags=[r.cq?`<span class="tagx cq">${r.cq==='EW'?'타 브랜드 보유 · 연장보증(EW)':'타 브랜드 보유 +'+esc(r.cq)}</span>`:'',r.remark?`<span class="tagx rm">${esc(r.remark)}</span>`:''].join('');
-      return`<tr><td>${esc(r.model)}${r.edition?'<span class="tagx ed" style="margin-left:6px">에디션</span>':''}<div class="stks">${stockBadge(st)}</div></td><td>${wn(base)}</td><td>${r.rate==null?'-':r.rate?'<span class="dc">'+r.rate+'%</span>':'0%'}</td><td>${r.total?'<span class="dc">-'+wn(r.total)+'</span>':'-'}</td><td class="final">${fin!=null&&r.total?wn(fin)+'<small>기본할인 반영</small>':'<a class="sbtn" data-sms="이번 달 조건 문의: '+esc(r.model)+' ('+esc(x.year)+')">조건 받기</a>'}</td><td class="rmk">${mb}${tags||(!mb?'<span style="color:var(--muted)">-</span>':'')}</td></tr>`}).join('')+'</tbody></table></div>'}).join('');
+      return`<tr><td>${esc(r.model)}${r.edition?'<span class="tagx ed" style="margin-left:6px">에디션</span>':''}<div class="stks">${stockBadge(st)}</div></td><td>${wn(base)}</td><td>${dc}</td><td class="rmk">${mb}${tags}</td></tr>`}).join('')+'</tbody></table></div>'}).join('');
   $('pCount').textContent=n+'개 모델';
   $('pTables').innerHTML=html||'<div class="empty">일치하는 모델이 없습니다.</div>';bindLinks($('pTables'));
 }
@@ -1168,3 +1176,4 @@ Promise.all([g('d'+d),g('total')]).then(function(v){document.getElementById('vcT
 </script>
 </body>
 </html>
+

@@ -1,13 +1,13 @@
 {
  "month": "2027년 1월",
- "updated": "2027.01.01 벤츠코리아 1월 프로모션 기준",
+ "updated": "2027.01.01 판매조건 기준",
  "status": "live",
- "headline": "1월 판매조건입니다. 연식(27년식·26년식)별 기본 할인과 벤츠파이낸셜 이용 시 추가 할인, 할부 금리를 확인하세요. E 300은 트레이드인 시 최대 21%까지 할인됩니다.",
+ "headline": "1월 판매조건입니다. 현금 할인과 벤츠파이낸셜(MBF) 이용 시 할인을 위아래로 비교해 보세요.",
  "notes": [
-  "할인 금액은 차량가 × 기본할인율로 계산한 금액이며, 차량가는 12월 가격표 기준입니다.",
-  "할부 금리는 벤츠파이낸셜 60개월 일반 할부, 선수금 30% 기준입니다. 조건에 따라 금리가 더 낮아질 수 있습니다.",
-  "벤츠 보유 고객 재구매 시 1~2% 추가, 벤츠 인증중고차로 기존 차량을 매각(트레이드인)하시면 1% 더 추가됩니다. 타 브랜드 보유 할인은 표에 따로 표시했습니다.",
-  "예상 차량가는 참고 금액이며 등록비·옵션·보험료는 포함되지 않습니다. 재고와 출고 시기에 따라 조건이 달라질 수 있어 상담 시 정확한 금액으로 다시 안내해 드립니다."
+  "할인 금액은 개소세 인하 전 차량가 × 할인율로 계산한 금액입니다.",
+  "벤츠파이낸셜 할인율은 기본할인에 추가 혜택을 더한 합계이며, 벤츠파이낸셜 금융상품을 이용하실 때 적용됩니다.",
+  "예상 차량가는 차량가(개소세 적용가)에서 할인 금액을 뺀 참고 금액이며, 등록비·옵션·보험료는 포함되지 않습니다.",
+  "재고와 출고 시기에 따라 조건이 달라질 수 있어 상담 시 정확한 금액으로 다시 안내해 드립니다."
  ],
  "groups": [
   {
@@ -45,11 +45,18 @@
      "after": 70800000,
      "rate": 9,
      "total": 6372000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 13%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 13,
+       "total": 9204000
+      }
+     ]
     }
    ]
   },
@@ -64,11 +71,18 @@
      "after": 77500000,
      "rate": 14,
      "total": 10850000,
-     "mbf": "5.99%",
+     "mbf": "5.8%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 18%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 18,
+       "total": 13950000
+      }
+     ]
     },
     {
      "model": "E 200 AMG Line",
@@ -76,11 +90,18 @@
      "after": 81000000,
      "rate": 14,
      "total": 11340000,
-     "mbf": "5.99%",
+     "mbf": "5.8%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +3% (총 17%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 17,
+       "total": 13770000
+      }
+     ]
     },
     {
      "model": "E 220 d 4MATIC AVANTGARDE",
@@ -88,7 +109,7 @@
      "after": 87500000,
      "rate": 6,
      "total": 5250000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -100,11 +121,18 @@
      "after": 94800000,
      "rate": 10,
      "total": 9480000,
-     "mbf": "5.44%",
+     "mbf": "4.7%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 14%) · 24개월 무이자 가능 · E 300 미만 벤츠 트레이드인 시 +7% 추가 (재구매 1% · 트레이드인 1% · 트레이드업 5%), 최대 21%",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 14,
+       "total": 13272000
+      }
+     ]
     },
     {
      "model": "E 300 4MATIC AMG Line",
@@ -112,11 +140,18 @@
      "after": 100100000,
      "rate": 10,
      "total": 10010000,
-     "mbf": "5.44%",
+     "mbf": "4.7%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 14%) · 24개월 무이자 가능 · E 300 미만 벤츠 트레이드인 시 +7% 추가 (재구매 1% · 트레이드인 1% · 트레이드업 5%), 최대 21%",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 14,
+       "total": 14014000
+      }
+     ]
     },
     {
      "model": "E 350 e 4MATIC EXCLUSIVE",
@@ -124,7 +159,7 @@
      "after": 101100000,
      "rate": 7,
      "total": 7077000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -136,7 +171,7 @@
      "after": 129500000,
      "rate": 10,
      "total": 12950000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -148,7 +183,7 @@
      "after": 117200000,
      "rate": 10,
      "total": 11720000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -169,7 +204,7 @@
      "total": 4110000,
      "mbf": "",
      "lease": "",
-     "cq": "1%",
+     "cq": "",
      "remark": "",
      "edition": false
     },
@@ -179,11 +214,18 @@
      "after": 77000000,
      "rate": 11,
      "total": 8470000,
-     "mbf": "6.97%",
+     "mbf": "6.9%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 12%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 12,
+       "total": 9240000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC AVANTGARDE",
@@ -191,11 +233,18 @@
      "after": 82500000,
      "rate": 11,
      "total": 9075000,
-     "mbf": "6.97%",
+     "mbf": "6.9%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 12%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 12,
+       "total": 9900000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC Coupé AVANTGARDE",
@@ -203,11 +252,18 @@
      "after": 86600000,
      "rate": 11,
      "total": 9526000,
-     "mbf": "5.86%",
+     "mbf": "5.4%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 12%)",
-     "edition": false
+     "remark": "MBF 2년 할부 1.4% 저금리",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 12,
+       "total": 10392000
+      }
+     ]
     },
     {
      "model": "GLC 300 AMG Line",
@@ -215,11 +271,18 @@
      "after": 95500000,
      "rate": 11,
      "total": 10505000,
-     "mbf": "6.97%",
+     "mbf": "6.9%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 12%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 12,
+       "total": 11460000
+      }
+     ]
     },
     {
      "model": "GLC 300 Coupé AMG Line",
@@ -227,11 +290,18 @@
      "after": 96900000,
      "rate": 11,
      "total": 10659000,
-     "mbf": "5.86%",
+     "mbf": "5.4%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 12%)",
-     "edition": false
+     "remark": "MBF 2년 할부 1.4% 저금리",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 12,
+       "total": 11628000
+      }
+     ]
     },
     {
      "model": "AMG GLC 53 4MATIC+",
@@ -263,10 +333,10 @@
      "after": 136700000,
      "rate": 5,
      "total": 6835000,
-     "mbf": "5.62%",
+     "mbf": "5.2%",
      "lease": "",
      "cq": "1%",
-     "remark": "",
+     "remark": "MBF 2년 할부 최대선수금 기준 0.6%",
      "edition": false
     },
     {
@@ -359,10 +429,10 @@
      "after": 275000000,
      "rate": null,
      "total": null,
-     "mbf": "4.16%",
+     "mbf": "3.3%",
      "lease": "",
      "cq": "",
-     "remark": "24·36개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -371,10 +441,10 @@
      "after": 301000000,
      "rate": null,
      "total": null,
-     "mbf": "4.16%",
+     "mbf": "3.3%",
      "lease": "",
      "cq": "",
-     "remark": "24·36개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     }
    ]
@@ -390,7 +460,7 @@
      "after": 77600000,
      "rate": 6,
      "total": 4656000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -402,7 +472,7 @@
      "after": 100800000,
      "rate": 2,
      "total": 2016000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -414,7 +484,7 @@
      "after": 84100000,
      "rate": 6,
      "total": 5046000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -426,7 +496,7 @@
      "after": 105200000,
      "rate": 2,
      "total": 2104000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -438,7 +508,7 @@
      "after": 110600000,
      "rate": 2,
      "total": 2212000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -450,7 +520,7 @@
      "after": 116600000,
      "rate": 2,
      "total": 2332000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -462,7 +532,7 @@
      "after": 149500000,
      "rate": 8,
      "total": 11960000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -474,7 +544,7 @@
      "after": 212600000,
      "rate": 2,
      "total": 4252000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -486,7 +556,7 @@
      "after": 283100000,
      "rate": null,
      "total": null,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -498,7 +568,7 @@
      "after": 161800000,
      "rate": 8,
      "total": 12944000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -515,108 +585,108 @@
      "model": "S 350 d 4MATIC (W223)",
      "before": 154000000,
      "after": 154000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "S 450 4MATIC (SWB) (V223)",
      "before": 162000000,
      "after": 162000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "S 450 AMG (V223)",
      "before": 195400000,
      "after": 195400000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "S 450 EXCLUSIVE (V223)",
      "before": 175400000,
      "after": 175400000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "S 500 4MATIC (V223)",
      "before": 220000000,
      "after": 220000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "S 580 4MATIC (V223)",
      "before": 270000000,
      "after": 270000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "Maybach S 580 (Z223)",
      "before": 317000000,
      "after": 317000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
-     "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "cq": "",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "Maybach S 580 MANUFAKTUR",
      "before": 336000000,
      "after": 336000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
-     "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "cq": "",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     },
     {
      "model": "Maybach S 680 (Z223)",
      "before": 407000000,
      "after": 407000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "6.9%",
      "lease": "",
-     "cq": "2%",
-     "remark": "기존 E-Class 이상 보유 고객(Key-to-Key): 재구매 2% + 취득세 지원 4% + 트레이드인 3% = 최대 9% · 주유상품권 50만원 / Key-to-Key 특별 할부 5.40% · 24개월 무이자 가능",
+     "cq": "",
+     "remark": "기존 S-Class·GLS 보유 고객: 취득세 지원 4% · 트레이드인 3% · 주유상품권 50만원 / MBF 할부 무이자 가능 · 운용리스 저금리 / MOU·법인 저금리 적용",
      "edition": false
     }
    ]
@@ -635,7 +705,7 @@
      "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "보증 연장 2년/7만km",
+     "remark": "MBK WP 2년",
      "edition": false
     },
     {
@@ -647,7 +717,7 @@
      "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "보증 연장 2년/7만km",
+     "remark": "MBK WP 2년",
      "edition": false
     },
     {
@@ -656,10 +726,10 @@
      "after": 55800000,
      "rate": null,
      "total": 1000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "100만원 할인",
+     "remark": "",
      "edition": false
     },
     {
@@ -668,10 +738,10 @@
      "after": 58900000,
      "rate": null,
      "total": 1000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "100만원 할인",
+     "remark": "",
      "edition": false
     },
     {
@@ -680,10 +750,10 @@
      "after": 52900000,
      "rate": null,
      "total": 1000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "100만원 할인",
+     "remark": "",
      "edition": false
     },
     {
@@ -692,10 +762,10 @@
      "after": 67700000,
      "rate": null,
      "total": 1000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "100만원 할인",
+     "remark": "",
      "edition": false
     },
     {
@@ -704,10 +774,10 @@
      "after": 63700000,
      "rate": null,
      "total": 1000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "100만원 할인",
+     "remark": "",
      "edition": false
     },
     {
@@ -716,10 +786,10 @@
      "after": 69900000,
      "rate": null,
      "total": 1000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "100만원 할인",
+     "remark": "",
      "edition": false
     },
     {
@@ -728,7 +798,7 @@
      "after": 90000000,
      "rate": null,
      "total": null,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -740,7 +810,7 @@
      "after": 94800000,
      "rate": null,
      "total": null,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -759,10 +829,10 @@
      "after": 124000000,
      "rate": null,
      "total": null,
-     "mbf": "5.39%",
+     "mbf": "3.3%",
      "lease": "",
      "cq": "2%",
-     "remark": "벤츠파이낸셜 이용 시 2% 할인",
+     "remark": "",
      "edition": false
     }
    ]
@@ -773,39 +843,15 @@
    "label": "컴팩트",
    "rows": [
     {
-     "model": "A 220 (W177)",
-     "before": 48100000,
-     "after": 48700000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
      "model": "AMG CLA 45 S 4MATIC+ (C118)",
      "before": 90600000,
      "after": 91800000,
      "rate": 5,
      "total": 4530000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
-     "edition": false
-    },
-    {
-     "model": "GLB 250 4MATIC (X247)",
-     "before": 71100000,
-     "after": 72000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
-     "lease": "",
-     "cq": "",
-     "remark": "벤츠파이낸셜 특별할인 +5%",
      "edition": false
     },
     {
@@ -814,35 +860,37 @@
      "after": 79500000,
      "rate": 9,
      "total": 7065000,
-     "mbf": "3.75%",
-     "lease": "",
-     "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 13%) · 24·36·48개월 무이자 가능",
-     "edition": false
-    },
-    {
-     "model": "CLA 250 4MATIC AMG Line (C118)",
-     "before": 63700000,
-     "after": 64500000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
+     "mbf": "2.4%",
      "lease": "",
      "cq": "",
      "remark": "",
-     "edition": false
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 13,
+       "total": 10205000
+      }
+     ]
     },
     {
      "model": "GLA 250 4MATIC AMG Line (H247)",
      "before": 69100000,
      "after": 70000000,
-     "rate": null,
-     "total": null,
-     "mbf": "6.97%",
+     "rate": 9,
+     "total": 6219000,
+     "mbf": "6.9%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 특별할인 +4%",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 13,
+       "total": 8983000
+      }
+     ]
     }
    ]
   },
@@ -857,11 +905,18 @@
      "after": 68300000,
      "rate": 10,
      "total": 6750000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +5% (총 15%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 15,
+       "total": 10125000
+      }
+     ]
     },
     {
      "model": "C 200 AVANTGARDE (W206)",
@@ -869,23 +924,37 @@
      "after": 65100000,
      "rate": 10,
      "total": 6430000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +5% (총 15%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 15,
+       "total": 9645000
+      }
+     ]
     },
     {
      "model": "C 200 Finale 에디션",
      "before": 66300000,
-     "after": null,
+     "after": 66300000,
      "rate": 10,
      "total": 6630000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +5% (총 15%)",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 15,
+       "total": 9945000
+      }
+     ]
     }
    ]
   },
@@ -900,7 +969,7 @@
      "after": 143000000,
      "rate": 15,
      "total": 21240000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -912,11 +981,18 @@
      "after": 77500000,
      "rate": 15,
      "total": 11490000,
-     "mbf": "5.99%",
+     "mbf": "5.7%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +5% (총 20%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 20,
+       "total": 15320000
+      }
+     ]
     },
     {
      "model": "E 200 AMG Line (ROF 에디션)",
@@ -924,11 +1000,18 @@
      "after": null,
      "rate": 15,
      "total": 12139500,
-     "mbf": "5.99%",
+     "mbf": "5.7%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 19%)",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 19,
+       "total": 15376700
+      }
+     ]
     },
     {
      "model": "E 200 AMG Line (W214)",
@@ -936,11 +1019,18 @@
      "after": 81000000,
      "rate": 15,
      "total": 12000000,
-     "mbf": "5.99%",
+     "mbf": "5.7%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 19%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 19,
+       "total": 15200000
+      }
+     ]
     },
     {
      "model": "E 200 AVANTGARDE (W214)",
@@ -948,7 +1038,7 @@
      "after": 77500000,
      "rate": 16,
      "total": 12240000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -960,7 +1050,7 @@
      "after": 87200000,
      "rate": 12,
      "total": 10332000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -972,11 +1062,18 @@
      "after": null,
      "rate": 10,
      "total": 10340000,
-     "mbf": "5.44%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 14%) · 24개월 무이자 가능 · E 300 미만 벤츠 트레이드인 시 +7% 추가 (재구매 1% · 트레이드인 1% · 트레이드업 5%), 최대 21%",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 14,
+       "total": 14476000
+      }
+     ]
     },
     {
      "model": "E 300 4MATIC AMG Line (W214)",
@@ -984,11 +1081,18 @@
      "after": 99000000,
      "rate": 10,
      "total": 9770000,
-     "mbf": "5.44%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 14%) · 24개월 무이자 가능 · E 300 미만 벤츠 트레이드인 시 +7% 추가 (재구매 1% · 트레이드인 1% · 트레이드업 5%), 최대 21%",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 14,
+       "total": 13678000
+      }
+     ]
     },
     {
      "model": "E 300 4MATIC EXCLUSIVE (W214)",
@@ -996,11 +1100,18 @@
      "after": 94800000,
      "rate": 10,
      "total": 9360000,
-     "mbf": "5.44%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 14%) · 24개월 무이자 가능 · E 300 미만 벤츠 트레이드인 시 +7% 추가 (재구매 1% · 트레이드인 1% · 트레이드업 5%), 최대 21%",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 14,
+       "total": 13104000
+      }
+     ]
     },
     {
      "model": "E 350 e 4MATIC EXCLUSIVE (W214)",
@@ -1008,7 +1119,7 @@
      "after": 100000000,
      "rate": 14,
      "total": 13818000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1020,7 +1131,7 @@
      "after": 116000000,
      "rate": 11,
      "total": 12606000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1032,7 +1143,7 @@
      "after": 129600000,
      "rate": 11,
      "total": 14102000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1046,52 +1157,28 @@
    "label": "S-Class·Maybach",
    "rows": [
     {
-     "model": "AMG S 63 E Performance (V223)",
-     "before": 297600000,
-     "after": 299000000,
-     "rate": null,
-     "total": null,
-     "mbf": "3.86%",
-     "lease": "",
-     "cq": "",
-     "remark": "24·36·48개월 무이자 가능",
-     "edition": false
-    },
-    {
-     "model": "S 350 d 4MATIC (W223)",
-     "before": 152600000,
-     "after": 154000000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.43%",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
      "model": "S 450 4MATIC (SWB) (V223)",
      "before": 160600000,
      "after": 162000000,
      "rate": 7,
      "total": 11242000,
-     "mbf": "5.50%",
-     "lease": "",
-     "cq": "",
-     "remark": "벤츠파이낸셜 할부 시 총 11% · 운용리스 시 총 13% · 24개월 무이자 가능",
-     "edition": false
-    },
-    {
-     "model": "S 450 4MATIC (V223)",
-     "before": 191600000,
-     "after": 193000000,
-     "rate": 10,
-     "total": 19160000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
-     "edition": false
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜 할부",
+       "rate": 11,
+       "total": 17666000
+      },
+      {
+       "label": "벤츠파이낸셜 운용리스",
+       "rate": 13,
+       "total": 20878000
+      }
+     ]
     },
     {
      "model": "S 450 4MATIC (CY25/2)",
@@ -1099,19 +1186,7 @@
      "after": 195000000,
      "rate": 10,
      "total": 19360000,
-     "mbf": "7.43%",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
-     "model": "S 500 4MATIC (V223)",
-     "before": 213600000,
-     "after": 215000000,
-     "rate": 10,
-     "total": 21360000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1123,7 +1198,7 @@
      "after": 217000000,
      "rate": 10,
      "total": 21560000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1135,7 +1210,7 @@
      "after": 260000000,
      "rate": 10,
      "total": 25860000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1147,11 +1222,18 @@
      "after": 317000000,
      "rate": 9,
      "total": 28404000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "운용리스 시 +2% · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜 운용리스",
+       "rate": 11,
+       "total": 34716000
+      }
+     ]
     },
     {
      "model": "Maybach S 680 (Z223)",
@@ -1159,11 +1241,18 @@
      "after": 403000000,
      "rate": 9,
      "total": 36144000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "7%",
-     "remark": "벤츠 재구매 시 +9% · 운용리스 시 +2% · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "캐시리텐션 9% 적용 · MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜 운용리스",
+       "rate": 11,
+       "total": 44176000
+      }
+     ]
     }
    ]
   },
@@ -1178,7 +1267,7 @@
      "after": 115000000,
      "rate": 3,
      "total": 3408000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1190,19 +1279,7 @@
      "after": 109100000,
      "rate": 3,
      "total": 3231000,
-     "mbf": "7.63%",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
-     "model": "AMG SL 43 (R232)",
-     "before": 158600000,
-     "after": 160000000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1214,7 +1291,7 @@
      "after": 250000000,
      "rate": 9,
      "total": 22500000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1226,10 +1303,10 @@
      "after": 344000000,
      "rate": 2,
      "total": 6852000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "7%",
-     "remark": "벤츠 재구매 시 +9%",
+     "remark": "캐시리텐션 9% 적용",
      "edition": false
     },
     {
@@ -1238,7 +1315,7 @@
      "after": 149500000,
      "rate": 9,
      "total": 13329000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1250,31 +1327,7 @@
      "after": 164000000,
      "rate": 9,
      "total": 14634000,
-     "mbf": "7.63%",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
-     "model": "AMG GT 55 4MATIC+ Coupé (C192)",
-     "before": 208600000,
-     "after": 210000000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
-     "lease": "",
-     "cq": "",
-     "remark": "",
-     "edition": false
-    },
-    {
-     "model": "AMG GT 63 E Performance (C192)",
-     "before": 278600000,
-     "after": 280000000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1286,7 +1339,7 @@
      "after": null,
      "rate": 4,
      "total": 3456000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1298,7 +1351,7 @@
      "after": 83100000,
      "rate": 4,
      "total": 3284000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1310,7 +1363,7 @@
      "after": null,
      "rate": 5,
      "total": 4010000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1322,7 +1375,7 @@
      "after": 76700000,
      "rate": 5,
      "total": 3785000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1334,7 +1387,7 @@
      "after": 104000000,
      "rate": 6,
      "total": 6156000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1346,7 +1399,7 @@
      "after": 99700000,
      "rate": 9,
      "total": 8856000,
-     "mbf": "7.63%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1365,7 +1418,7 @@
      "after": 82200000,
      "rate": 10,
      "total": 8120000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "1%",
      "remark": "",
@@ -1377,11 +1430,18 @@
      "after": 92500000,
      "rate": 12,
      "total": 10968000,
-     "mbf": "5.46%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 16%) · 24개월 무이자 가능",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 16,
+       "total": 14624000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC (ROF 에디션)",
@@ -1389,11 +1449,18 @@
      "after": null,
      "rate": 12,
      "total": 11119200,
-     "mbf": "5.46%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 16%) · 24개월 무이자 가능",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 16,
+       "total": 14825600
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC (140주년 에디션)",
@@ -1401,11 +1468,18 @@
      "after": null,
      "rate": 12,
      "total": 11616000,
-     "mbf": "5.46%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 16%) · 24개월 무이자 가능",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 16,
+       "total": 15488000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC AVANTGARDE (X254)",
@@ -1413,11 +1487,18 @@
      "after": 82500000,
      "rate": 7,
      "total": 5698000,
-     "mbf": "",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 11%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 8954000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC Coupé (X254)",
@@ -1425,11 +1506,18 @@
      "after": 96900000,
      "rate": 9,
      "total": 8613000,
-     "mbf": "5.46%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 13%) · 24개월 무이자 가능",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 13,
+       "total": 12441000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC Coupé (ROF 에디션)",
@@ -1437,11 +1525,18 @@
      "after": null,
      "rate": 9,
      "total": 8726400,
-     "mbf": "5.46%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 13%) · 24개월 무이자 가능",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 13,
+       "total": 12604800
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC Coupé (140주년 에디션)",
@@ -1449,11 +1544,18 @@
      "after": null,
      "rate": 9,
      "total": 9099000,
-     "mbf": "5.46%",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 13%) · 24개월 무이자 가능",
-     "edition": true
+     "remark": "",
+     "edition": true,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 13,
+       "total": 13143000
+      }
+     ]
     },
     {
      "model": "GLC 300 4MATIC Coupé AVANTGARDE (X254)",
@@ -1461,11 +1563,18 @@
      "after": 86600000,
      "rate": 7,
      "total": 5985000,
-     "mbf": "",
+     "mbf": "4.8%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 11%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 9405000
+      }
+     ]
     },
     {
      "model": "GLE 300 d 4MATIC (V167)",
@@ -1485,10 +1594,10 @@
      "after": 118000000,
      "rate": 14,
      "total": 16324000,
-     "mbf": "4.99%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "1%",
-     "remark": "24개월 무이자 가능",
+     "remark": "",
      "edition": false
     },
     {
@@ -1497,11 +1606,18 @@
      "after": 129000000,
      "rate": 12,
      "total": 15312000,
-     "mbf": "6.97%",
+     "mbf": "6.9%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +5% (총 17%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 17,
+       "total": 21692000
+      }
+     ]
     },
     {
      "model": "GLE 450 4MATIC AMG Line (V167)",
@@ -1509,11 +1625,18 @@
      "after": 139000000,
      "rate": 12,
      "total": 16512000,
-     "mbf": "6.97%",
+     "mbf": "6.9%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +5% (총 17%)",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 17,
+       "total": 23392000
+      }
+     ]
     },
     {
      "model": "GLE 450 4MATIC Coupé AMG Line (C167)",
@@ -1521,11 +1644,18 @@
      "after": 142500000,
      "rate": 15,
      "total": 21165000,
-     "mbf": "4.88%",
+     "mbf": "4.2%",
      "lease": "",
      "cq": "1%",
-     "remark": "벤츠파이낸셜 이용 시 +4% (총 19%) · 24개월 무이자 가능",
-     "edition": false
+     "remark": "",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 19,
+       "total": 26809000
+      }
+     ]
     },
     {
      "model": "GLE 450 d 4MATIC Coupé AMG Line (C167)",
@@ -1533,10 +1663,10 @@
      "after": 134000000,
      "rate": 19,
      "total": 25194000,
-     "mbf": "4.88%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "1%",
-     "remark": "24개월 무이자 가능",
+     "remark": "",
      "edition": false
     },
     {
@@ -1545,10 +1675,10 @@
      "after": 158500000,
      "rate": 12,
      "total": 18852000,
-     "mbf": "5.04%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "",
-     "remark": "24개월 무이자 가능",
+     "remark": "",
      "edition": false
     },
     {
@@ -1557,7 +1687,7 @@
      "after": 158500000,
      "rate": 2,
      "total": 3142000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1569,10 +1699,10 @@
      "after": 193400000,
      "rate": 13,
      "total": 24960000,
-     "mbf": "5.04%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "",
-     "remark": "24개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1581,10 +1711,10 @@
      "after": 210000000,
      "rate": 5,
      "total": 10430000,
-     "mbf": "4.02%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "",
-     "remark": "24·36·48개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1593,10 +1723,10 @@
      "after": 295000000,
      "rate": 9,
      "total": 26424000,
-     "mbf": "5.10%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "7%",
-     "remark": "벤츠 재구매 시 +9% · 24개월 무이자 가능",
+     "remark": "캐시리텐션 9% 적용",
      "edition": false
     },
     {
@@ -1605,19 +1735,19 @@
      "after": 337000000,
      "rate": 9,
      "total": 30204000,
-     "mbf": "5.10%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "7%",
-     "remark": "벤츠 재구매 시 +9% · 24개월 무이자 가능",
+     "remark": "캐시리텐션 9% 적용",
      "edition": false
     },
     {
      "model": "G 450 d (W465)",
      "before": 193500000,
      "after": 194900000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.43%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1627,9 +1757,9 @@
      "model": "G 450 MANUFAKTUR (W465)",
      "before": 217700000,
      "after": 219100000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.43%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "",
      "lease": "",
      "cq": "",
      "remark": "",
@@ -1639,24 +1769,24 @@
      "model": "AMG G 63 (W465)",
      "before": 261200000,
      "after": 262600000,
-     "rate": null,
-     "total": null,
-     "mbf": "4.16%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "3.3%",
      "lease": "",
      "cq": "",
-     "remark": "24·36개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
      "model": "AMG G 63 MANUFAKTUR (W465)",
      "before": 288400000,
      "after": 289800000,
-     "rate": null,
-     "total": null,
-     "mbf": "4.16%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "3.3%",
      "lease": "",
      "cq": "",
-     "remark": "24·36개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1665,7 +1795,7 @@
      "after": 103600000,
      "rate": 7,
      "total": 7161000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "1%",
      "remark": "",
@@ -1677,7 +1807,7 @@
      "after": 108300000,
      "rate": 3,
      "total": 3207000,
-     "mbf": "7.43%",
+     "mbf": "",
      "lease": "",
      "cq": "1%",
      "remark": "",
@@ -1689,10 +1819,10 @@
      "after": 166000000,
      "rate": 14,
      "total": 23044000,
-     "mbf": "3.71%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "1%",
-     "remark": "24·36·48개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     },
     {
@@ -1701,10 +1831,10 @@
      "after": 170000000,
      "rate": 14,
      "total": 23604000,
-     "mbf": "3.71%",
+     "mbf": "3.0%",
      "lease": "",
      "cq": "1%",
-     "remark": "24·36·48개월 무이자 가능",
+     "remark": "MBF 무이자 가능",
      "edition": false
     }
    ]
@@ -1720,11 +1850,18 @@
      "after": 110000000,
      "rate": 10,
      "total": 11000000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 11%) · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 12100000
+      }
+     ]
     },
     {
      "model": "EQE 350+ SUV (X294)",
@@ -1732,11 +1869,18 @@
      "after": 106000000,
      "rate": 10,
      "total": 10600000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 11%) · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 11660000
+      }
+     ]
     },
     {
      "model": "EQE 500 4MATIC SUV (X294)",
@@ -1744,11 +1888,18 @@
      "after": 141000000,
      "rate": 10,
      "total": 14080000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 11%) · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 15488000
+      }
+     ]
     },
     {
      "model": "EQS 450 4MATIC SUV (X296)",
@@ -1756,11 +1907,18 @@
      "after": 166000000,
      "rate": 10,
      "total": 16460000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 11%) · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 18106000
+      }
+     ]
     },
     {
      "model": "EQS 580 4MATIC SUV (X296)",
@@ -1768,34 +1926,41 @@
      "after": 192000000,
      "rate": 10,
      "total": 19060000,
-     "mbf": "6.97%",
+     "mbf": "",
      "lease": "",
      "cq": "7%",
-     "remark": "벤츠파이낸셜 이용 시 +1% (총 11%) · 벤츠 재구매 시 +9% · 보증 연장 2년/7만km",
-     "edition": false
+     "remark": "캐시리텐션 9% 적용 · MBK WP 2년",
+     "edition": false,
+     "fin": [
+      {
+       "label": "벤츠파이낸셜",
+       "rate": 11,
+       "total": 20966000
+      }
+     ]
     },
     {
      "model": "G 580 with EQ Technology (N465)",
      "before": 214700000,
      "after": 216100000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "",
      "lease": "",
      "cq": "",
-     "remark": "보증 연장 2년/7만km",
+     "remark": "MBK WP 2년",
      "edition": false
     },
     {
      "model": "Maybach EQS 680 4MATIC SUV (Z296)",
      "before": 233600000,
      "after": 235000000,
-     "rate": null,
-     "total": null,
-     "mbf": "7.63%",
+     "rate": 0,
+     "total": 0,
+     "mbf": "",
      "lease": "",
      "cq": "7%",
-     "remark": "벤츠 재구매 시 +9% · 보증 연장 2년/7만km",
+     "remark": "캐시리텐션 9% 적용 · MBK WP 2년",
      "edition": false
     }
    ]
